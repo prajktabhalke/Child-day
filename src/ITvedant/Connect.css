@@ -1,0 +1,68 @@
+.connect {
+  min-height: 50vh;
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #333, #111);
+  color: white;
+}
+
+.connect h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.connect ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+}
+
+.connect ul li a {
+  text-decoration: none;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  transition: 0.3s ease-in-out;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+/* Individual button colors */
+.connect ul li:nth-child(1) a {
+  background: #1877f2; /* Facebook Blue */
+}
+
+.connect ul li:nth-child(2) a {
+  background: #e4405f; /* Instagram Pink */
+}
+
+.connect ul li:nth-child(3) a {
+  background: #1da1f2; /* Twitter Blue */
+}
+
+.connect ul li:nth-child(4) a {
+  background: blue; /* LinkedIn  */
+}
+
+
+.connect ul li a:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+/* 🔹 Responsive */
+@media (max-width: 600px) {
+  .connect h2 {
+    font-size: 1.6rem;
+  }
+
+  .connect ul li a {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+}
+
+

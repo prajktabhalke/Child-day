@@ -1,0 +1,28 @@
+.about {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 0 auto 20px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.artist-img {
+  width: 100%;
+  max-width: 600px;   /* image मोठी दिसेल पण limit असेल */
+  height: auto;       /* proportion maintain होईल */
+  border-radius: 12px; /* कोपरे smooth */
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2); /* हलका shadow */
+  display: block;
+  margin: 0 auto;
+}
+
+

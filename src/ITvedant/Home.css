@@ -1,0 +1,43 @@
+.home {
+  height: 100vh;
+  width: 100%;
+  background: url("C:/Users/prajk/Desktop/Reactjsbypraju/react-rounting-app/public/images/banner.jpg") no-repeat center center/cover; /* 👈 apni image */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5); /* halka dark effect */
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.explore-btn {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  background: #ff3300;
+}
+
